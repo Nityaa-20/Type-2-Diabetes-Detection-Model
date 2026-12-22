@@ -1,0 +1,25 @@
+==================================================
+Config: SMOTE + LR(neutral)
+Threshold: 0.295
+==================================================
+Accuracy:    0.7727
+Recall:      0.8333
+F1:          0.7200
+Precision:   0.6338
+Specificity: 0.7400
+ROC AUC:     0.8370
+
+Confusion Matrix:  TN=74 FP=26 FN=9 TP=45
+
+--- Individual Models ---
+SVM: Acc=0.7338 Rec=0.5556 F1=0.5941
+XGBoost: Acc=0.7987 Rec=0.7778 F1=0.7304
+ExtraTrees: Acc=0.7857 Rec=0.7593 F1=0.7130
+
+--- All Stacking Configs ---
+original + LR(neutral): Acc=0.7532 Rec=0.8704 F1=0.7121 t=0.250 [PASS]
+original + LR(balanced): Acc=0.7532 Rec=0.8704 F1=0.7121 t=0.355 [PASS]
+original + LR(C=0.1): Acc=0.7597 Rec=0.8519 F1=0.7132 t=0.290 [PASS]
+SMOTE + LR(neutral): Acc=0.7727 Rec=0.8333 F1=0.7200 t=0.295 [PASS]
+SMOTE + LR(balanced): Acc=0.7727 Rec=0.8333 F1=0.7200 t=0.295 [PASS]
+SMOTE + LR(C=0.1): Acc=0.7727 Rec=0.8519 F1=0.7244 t=0.320 [PASS]
