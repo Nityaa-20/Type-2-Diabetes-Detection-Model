@@ -34,7 +34,7 @@ from sklearn.metrics import (
 # ===============================
 # 2. LOAD DATASET
 # ===============================
-df = pd.read_csv(r"C:\Users\HP-PC\Downloads\pima\diabetes.csv")
+df = pd.read_csv(r"C:\Users\Owner\OneDrive\Desktop\Projects\Diabetes App\diabetes.csv")
 print("Dataset shape:", df.shape)
 
 # ===============================
